@@ -1,0 +1,177 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+
+body{
+    background-color: #151515;
+    color:aliceblue;
+    font-family: sans-serif;
+}
+
+
+#history-menu {
+    background-color: #93032E;
+    border-color: goldenrod;
+    border-style: ridge;
+    position: fixed;
+    left: -175px;
+    top: 15%;
+    padding: 12px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-left-width: 0;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    transition: left 0.3s ease;
+    z-index: 1001;
+}
+
+#history-menu ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    height: 100%;
+}
+
+#history-menu ul li {
+    font-family: 'Cinzel', serif;
+    padding: 5px;
+    margin: 0;
+    background-color: #151515;
+    border-radius: 10px;
+    align-self: center;
+}
+
+#history-menu ul li a {
+    color: goldenrod;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+#history-menu ul li a:hover {
+    color: white;
+}
+
+#history-menu:hover {
+    left: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+#istoria-romei section {
+    scroll-margin-top: 80px;
+}
+
+
+
+
+#istoria-romei {
+    width: 80%;
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #93032E;
+    margin-top : 50px;
+    margin-bottom: 50px;
+    border-radius: 10px;
+    border-style: solid;
+    border-color: goldenrod;
+    padding:40px;
+}
+
+#istoria-romei h1 {
+    text-align: center;
+    margin-bottom: 60px;
+    color:goldenrod;
+}
+
+#istoria-romei section {
+    margin-bottom: 60px;
+}
+
+#istoria-romei h2 {
+    margin-bottom: 20px;
+}
+
+#istoria-romei p {
+    line-height: 1.7;
+    margin-bottom: 16px;
+    text-align: justify;
+}
+
+header{
+    position:sticky;
+    top: 0;
+    z-index: 1000;    
+}
+nav{
+    background-color: #93032E;
+    border-bottom: goldenrod;
+    border-bottom-style: solid;
+    position:relative;
+    top: 0px;
+    z-index: 1000;
+    
+}
+nav ul {
+    display: flex;
+
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    
+}
+a{
+    text-decoration: none;
+    color: goldenrod;
+}
+
+a::after {
+    content: "";
+    transition: 0.3s;
+}
+
+a:hover::after {
+    content: " ←";
+}
+
+nav ul li{
+    
+    
+    border-bottom-style:none !important ;
+    border-top-style:none !important ;
+    font-family: 'Cinzel' , serif;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    margin:0px;
+    flex-grow:1;
+    font-size: larger;
+    color:goldenrod;
+}
+nav ul li:hover{
+    border-color: aliceblue;
+    border-style: solid;
+    
+    border-width:1px;
+}
+
+footer{
+    background-color: #93032E;
+    padding:50px;
+    color:#151515;
+    margin-bottom: 0px;
+}
+footer > section{
+    display:inline-block;
+    position: relative;
+    left: 20%;
+}
