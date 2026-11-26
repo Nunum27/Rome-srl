@@ -1,0 +1,310 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+#acasa {
+    background-image: url("ahhh.png");
+    background-color: #960400;
+    background-size:auto;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: calc(100vh - 50px);
+}
+header{
+    position:sticky;
+    top: 0;
+    z-index: 1000;    
+}
+nav{
+    background-color: #93032E;
+    border-bottom: goldenrod;
+    border-bottom-style: solid;
+    position:relative;
+    top: 0px;
+    z-index: 1000;
+    
+}
+nav ul {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    
+}
+nav ul li{
+    
+    border-bottom-style:none !important ;
+    border-top-style:none !important ;
+    font-family: 'Cinzel' , serif;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    margin:0px;
+    flex-grow:1;
+    font-size: larger;
+}
+nav ul li:hover{
+    border-color: aliceblue;
+    border-style: solid;
+    
+    border-width:1px;
+}
+#menuContainer{
+    background-color: aqua;
+}
+
+aside{
+    
+    background-color: #93032E;
+    border-color: goldenrod;
+    border-style: ridge;
+    position:fixed;
+    left:-160px;
+    top:25%;
+    padding:12px;
+    /* padding-right: 0; */
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-left-width: 0;
+    height:500px;
+    display: flex;
+    transition: left 0.3s ease;
+
+}
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 60px;
+}
+aside ul{
+    display: flex;
+    flex-direction:column;
+    justify-content: space-evenly;
+    list-style-type: none;
+    padding-left: 0px;
+}
+aside ul li{
+
+    font-family: 'Cinzel' , serif;
+    padding:5px;
+    margin:0px;
+    background-color: #151515;
+    color: goldenrod;
+    border-radius: 10px;
+    align-self: center;
+}
+a::after {
+    content: "";
+    transition: 0.3s;
+}
+
+a:hover::after {
+    content: " ←";
+}
+aside:hover {
+    left:0;
+}
+
+
+
+#menu-toggle {
+    display: none; /* Schimba pentru meniu acesat prin buton*/
+}
+.menu-button {
+    display: none;
+    padding:5px;
+    background-color: goldenrod;
+    border-radius: 5px;
+    position: fixed;
+    left: 0;
+    top: 47.5%;
+    z-index: 100;
+    cursor: pointer;
+    transition: left 0.3s ease;
+}
+a{
+    color:goldenrod;
+    text-decoration: none;
+
+}
+#menu-toggle:checked ~ .menu {
+    left: 0;
+}
+#menu-toggle:checked ~ .menu-button{
+    left:45px;
+}
+
+
+
+h4{
+    font-family: sans-serif;
+}
+article p{
+    font-family: sans-serif;
+    line-height: 22px;
+    font-size: 16px;
+}
+article{
+        color:aliceblue;
+        transition:transform 1.5s, background-color 1s, color 1s, padding 1s, border 1s, border-radius 1s;
+
+}
+
+article:hover{
+    transform: scale(1.1);
+    background-color: #93032E;
+    color: goldenrod;
+    padding:10px;
+    border:goldenrod solid 2px;
+    border-radius: 10px;
+}
+
+
+
+
+
+@keyframes glorie_animata{
+    0%{transform: scale(1.7) rotate(15deg);
+    }
+    50%{
+        transform: scale(1);
+    }
+    100%{
+        transform:scale(1.7) rotate(-15deg);
+
+    }
+}
+
+#animatie {
+    position:absolute;
+    left:44%;
+    bottom: 5%;
+    font-family: 'Cinzel' , serif;
+    color:goldenrod;
+    animation-name:glorie_animata;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: linear;
+}
+
+
+
+
+
+body{
+    background-color: #151515;
+}
+
+#caesar-image{
+    grid-area: caesar-image;
+}
+#caesar-info{
+    grid-area:caesar-info;
+    max-width: 600px;
+}
+#augustus-image{
+    grid-area: augustus-image;
+}
+#augustus-info{
+    grid-area:augustus-info;
+    max-width: 600px;
+}
+#traian-image{
+    grid-area: traian-image;
+}
+#traian-info{
+    grid-area:traian-info;
+    max-width: 600px;
+}
+
+#hadrian-image{
+    grid-area: hadrian-image;
+}
+
+#hadrian-info{
+    grid-area:hadrian-info;
+    max-width: 600px;
+}
+
+#marcus-image{
+    grid-area: marcus-image;
+}
+#marcus-info{
+    grid-area:marcus-info;
+    max-width: 600px;
+}
+
+#constantin-image{
+    grid-area: constantin-image;
+}
+#constantin-info{
+    grid-area:constantin-info;
+    max-width: 600px;
+}
+
+/* #personalitati{
+    display: grid;
+    grid-template: ;
+}  */
+
+
+
+#personalitati {
+
+
+    width: 80%;
+    max-width: 1000px;
+    margin: 0 auto;
+    margin-top: 100px;
+    margin-bottom: 100px;
+
+
+    display: grid;
+    grid-template-areas: 'caesar-image  caesar-info caesar-info'
+                         'augustus-info augustus-info augustus-image'
+                         'traian-image traian-info traian-info'
+                         'hadrian-info hadrian-info hadrian-image'
+                         'marcus-image marcus-info marcus-info'
+                         'constantin-info constantin-info constantin-image'
+                         ;
+                         
+    align-items: center;
+    column-gap: 100px;
+    row-gap: 100px;
+}
+
+#personalitati img {
+    width: 300px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: #93032E;
+    border-style: solid;
+    border-color:goldenrod;
+}
+
+
+
+
+
+
+
+
+footer{
+    background-color: #93032E;
+    padding:50px;
+    color:#151515;
+}
+footer > section{
+    display:inline-block;
+    position: relative;
+    left: 20%;
+}
+
+
